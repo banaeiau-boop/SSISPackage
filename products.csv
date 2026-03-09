@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,SubCategory,UnitPrice,CostPrice,StockQuantity,Supplier,IsActive,CreatedDate
+101,Car Insurance Basic,Insurance,Motor,850,400,999,RAA Insurance,Y,1/01/2019
+102,car insurance premium,Insurance,Motor,1250.5,600,999,RAA Insurance,Y,1/01/2019
+103,HOME INSURANCE STANDARD,Insurance,Home,1100,520,999,RAA Insurance,Y,1/06/2019
+104,Home Insurance Premium,Insurance,Home,1850.75,900,999,RAA Insurance,Y,1/06/2019
+105,roadside assistance basic,Roadside,Assistance,99,40,999,RAA Roadside,Y,1/01/2020
+106,Roadside Assistance Premium,Roadside,Assistance,189.5,80,999,RAA Roadside,Y,1/01/2020
+107,travel insurance domestic,Insurance,Travel,299,120,999,RAA Travel,Y,1/03/2021
+108,Travel Insurance International,Insurance,Travel,599.99,250,999,RAA Travel,Y,1/03/2021
+109,LIFE INSURANCE BASIC,Insurance,Life,450,200,999,RAA Life,N,1/05/2018
+110,Pet Insurance,Insurance,Pet,-75,30,999,RAA Pet,Y,1/07/2022

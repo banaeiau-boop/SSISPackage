@@ -1,0 +1,11 @@
+CustomerID,FirstName,LastName,Email,Phone,DateOfBirth,Gender,Country,State,PostalCode,MembershipType,SignupDate
+1,john,smith,john.smith@gmail.com,412345678,15/03/1985,M,Australia,SA,5000,gold,10/01/2020
+2,SARAH,JONES,sarah.jones@hotmail.com,423456789,22/07/1990,F,Australia,VIC,3000,silver,5/03/2021
+3,michael,brown,,434567890,30/11/1978,M,Australia,NSW,2000,bronze,20/08/2019
+4,emily,davis,emily.davis@yahoo.com,4345678901,14/02/1995,F,Australia,QLD,4000,gold,15/05/2022
+5,chris,wilson,chris.wilson@gmail.com,456789012,8/09/1982,M,Australia,WA,6000,silver,30/11/2020
+6,jessica,taylor,jessica.taylor@outlook.com,467890123,25/04/1998,F,Australia,SA,5001,bronze,20/01/2023
+7,DAVID,ANDERSON,david.anderson@gmail.com,,1/12/1975,M,Australia,VIC,3001,gold,10/06/2018
+8,lisa,thomas,lisa.thomas@hotmail.com,489012345,18/06/1988,F,Australia,NSW,2001,silver,15/09/2021
+9,james,jackson,JAMES.JACKSON@GMAIL.COM,490123456,7/01/1993,M,Australia,QLD,4001,bronze,1/12/2022
+10,amanda,white,amanda.white@yahoo.com,401234567,30/08/1987,F,Australia,SA,5002,gold,25/03/2019

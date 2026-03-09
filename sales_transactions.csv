@@ -1,0 +1,16 @@
+TransactionID,CustomerID,ProductID,TransactionDate,Quantity,DiscountPercent,PaymentMethod,SalesRepID,Region,Status
+T001,1,101,15/01/2024,1,10,Credit Card,REP01,SA,Completed
+T002,2,103,16/01/2024,1,0,Direct Debit,REP02,VIC,Completed
+T003,3,105,17/01/2024,2,5,Cash,REP01,NSW,Completed
+T004,4,102,18/01/2024,1,15,Credit Card,REP03,QLD,Pending
+T005,5,106,19/01/2024,1,0,Direct Debit,REP02,WA,Completed
+T006,6,107,20/01/2024,1,10,Credit Card,REP04,SA,Completed
+T007,7,104,21/01/2024,1,20,Direct Debit,REP01,VIC,Cancelled
+T008,8,108,22/01/2024,2,5,Credit Card,REP03,NSW,Completed
+T009,9,101,23/01/2024,1,0,Cash,REP02,QLD,Completed
+T010,10,109,24/01/2024,1,10,Credit Card,REP04,SA,Pending
+T011,1,102,1/02/2024,1,0,Direct Debit,REP01,SA,Completed
+T012,3,103,3/02/2024,1,5,Credit Card,REP02,NSW,Completed
+T013,5,105,10/02/2024,3,0,Cash,REP03,WA,Completed
+T014,99,101,15/02/2024,1,0,Credit Card,REP01,SA,Completed
+T015,2,999,20/02/2024,1,10,Direct Debit,REP04,VIC,Completed
